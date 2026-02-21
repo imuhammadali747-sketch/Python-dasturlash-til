@@ -1,0 +1,12 @@
+print(2+2) 
+print(18+2)
+print(45-15)
+print(36+12)
+print(15+25)
+print(74+54)
+print(32+11)
+print(59-12)
+print(68+24)
+print(21+38)
+print("yakuni musollar") 
+ # pyright: ignore[reportShadowedImports]
